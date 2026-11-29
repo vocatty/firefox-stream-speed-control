@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "流媒体视频速度控制"
+  },
+  "extDescription": {
+    "message": "在 Disney+ 与 Prime Video 调整视频播放速度"
+  },
+  "actionTitle": {
+    "message": "视频速度"
+  },
+  "shortcutHint": {
+    "message": "快捷键： Z 减速　C 加速　X 重置"
+  },
+  "decreaseSpeed": {
+    "message": "减速（−0.25×）"
+  },
+  "increaseSpeed": {
+    "message": "加速（+0.25×）"
+  },
+  "resetSpeed": {
+    "message": "重置速度（1×）"
+  }
+}

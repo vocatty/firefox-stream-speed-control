@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "串流影片速度控制"
+  },
+  "extDescription": {
+    "message": "在 Disney+ 與 Prime Video 調整影片播放速度"
+  },
+  "actionTitle": {
+    "message": "影片速度"
+  },
+  "shortcutHint": {
+    "message": "快捷鍵： Z 減速　C 加速　X 還原"
+  },
+  "decreaseSpeed": {
+    "message": "減速（−0.25×）"
+  },
+  "increaseSpeed": {
+    "message": "加速（+0.25×）"
+  },
+  "resetSpeed": {
+    "message": "還原速度（1×）"
+  }
+}

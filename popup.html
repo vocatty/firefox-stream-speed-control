@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 240px; font: 14px sans-serif; padding: 12px; }
+  #label { font-size: 28px; font-weight: bold; text-align: center; margin: 4px 0 10px; }
+  .row { display: flex; gap: 6px; margin-bottom: 8px; }
+  button { flex: 1; padding: 6px 0; cursor: pointer; }
+  small { display: block; color: #777; }
+</style>
+</head>
+<body>
+  <div id="label">1×</div>
+  <div class="row">
+    <button id="minus" data-i18n-title="decreaseSpeed">−</button>
+    <button id="reset" data-i18n-title="resetSpeed">1×</button>
+    <button id="plus" data-i18n-title="increaseSpeed">＋</button>
+  </div>
+  <div class="row" id="presets"></div>
+  <small id="hint" data-i18n="shortcutHint">Shortcuts: Z slower · C faster · X reset</small>
+  <script src="popup.js"></script>
+</body>
+</html>

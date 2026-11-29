@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "스트리밍 영상 속도 제어"
+  },
+  "extDescription": {
+    "message": "Disney+ 및 Prime Video에서 동영상 재생 속도를 조절합니다"
+  },
+  "actionTitle": {
+    "message": "재생 속도"
+  },
+  "shortcutHint": {
+    "message": "단축키: Z 느리게 · C 빠르게 · X 초기화"
+  },
+  "decreaseSpeed": {
+    "message": "느리게 (−0.25×)"
+  },
+  "increaseSpeed": {
+    "message": "빠르게 (+0.25×)"
+  },
+  "resetSpeed": {
+    "message": "속도 초기화 (1×)"
+  }
+}

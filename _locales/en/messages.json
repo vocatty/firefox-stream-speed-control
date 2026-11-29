@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "Streaming Video Speed Control"
+  },
+  "extDescription": {
+    "message": "Adjust video playback speed on Disney+ and Prime Video."
+  },
+  "actionTitle": {
+    "message": "Video Speed"
+  },
+  "shortcutHint": {
+    "message": "Shortcuts: Z slower · C faster · X reset"
+  },
+  "decreaseSpeed": {
+    "message": "Decrease speed (-0.25×)"
+  },
+  "increaseSpeed": {
+    "message": "Increase speed (+0.25×)"
+  },
+  "resetSpeed": {
+    "message": "Reset speed (1×)"
+  }
+}

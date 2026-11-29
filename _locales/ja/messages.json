@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "ストリーミング動画速度コントロール"
+  },
+  "extDescription": {
+    "message": "Disney+ と Prime Video で動画の再生速度を調整します"
+  },
+  "actionTitle": {
+    "message": "再生速度"
+  },
+  "shortcutHint": {
+    "message": "ショートカット: Z 減速　C 加速　X リセット"
+  },
+  "decreaseSpeed": {
+    "message": "減速（−0.25×）"
+  },
+  "increaseSpeed": {
+    "message": "加速（+0.25×）"
+  },
+  "resetSpeed": {
+    "message": "速度をリセット（1×）"
+  }
+}
