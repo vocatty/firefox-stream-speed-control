@@ -2,9 +2,15 @@
   "manifest_version": 2,
   "default_locale": "en",
   "name": "__MSG_extName__",
-  "version": "1.1",
+  "version": "1.2",
   "description": "__MSG_extDescription__",
   "homepage_url": "https://github.com/vocatty/firefox-stream-speed-control",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
   "browser_specific_settings": {
     "gecko": {
       "id": "stream-speed@example.local",
@@ -20,7 +26,13 @@
   ],
   "browser_action": {
     "default_title": "__MSG_actionTitle__",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
   },
   "content_scripts": [
     {
@@ -30,6 +42,7 @@
         "*://*.amazon.com/*"
       ],
       "js": [
+        "settings.js",
         "content.js"
       ],
       "all_frames": true,

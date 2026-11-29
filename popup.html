@@ -3,11 +3,21 @@
 <head>
 <meta charset="utf-8">
 <style>
-  body { width: 240px; font: 14px sans-serif; padding: 12px; }
-  #label { font-size: 28px; font-weight: bold; text-align: center; margin: 4px 0 10px; }
+  body { width: 260px; font: 13px/1.4 sans-serif; padding: 12px; margin: 0; color: #1f2937; }
+  #label { font-size: 28px; font-weight: bold; text-align: center; margin: 2px 0 10px; }
   .row { display: flex; gap: 6px; margin-bottom: 8px; }
-  button { flex: 1; padding: 6px 0; cursor: pointer; }
-  small { display: block; color: #777; }
+  button { flex: 1; padding: 6px 0; cursor: pointer; border: 1px solid #d1d5db; border-radius: 6px; background: #f9fafb; color: inherit; font: inherit; }
+  button:hover { background: #eef2ff; border-color: #818cf8; }
+  #hint { display: block; color: #6b7280; font-size: 11px; margin-bottom: 8px; }
+  details { border-top: 1px solid #e5e7eb; padding-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; font-size: 12px; color: #374151; user-select: none; }
+  .setting-check { display: flex; align-items: center; gap: 6px; margin: 8px 0; cursor: pointer; font-size: 12px; }
+  .shortcut-list { display: flex; flex-direction: column; gap: 6px; margin: 6px 0; }
+  .shortcut-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; }
+  .key-btn { flex: 0 0 auto; min-width: 82px; padding: 4px 8px; font-size: 12px; font-weight: 600; text-align: center; }
+  .key-btn.recording { background: #e0e7ff; border-color: #4f46e5; color: #312e81; }
+  .status { min-height: 15px; font-size: 11px; color: #dc2626; margin: 2px 0 6px; }
+  #resetShortcuts { width: 100%; padding: 5px 8px; font-size: 12px; }
 </style>
 </head>
 <body>
@@ -18,7 +28,33 @@
     <button id="plus" data-i18n-title="increaseSpeed">＋</button>
   </div>
   <div class="row" id="presets"></div>
-  <small id="hint" data-i18n="shortcutHint">Shortcuts: Z slower · C faster · X reset</small>
+  <small id="hint"></small>
+
+  <details id="settingsPanel">
+    <summary data-i18n="settingsTitle">Settings</summary>
+    <label class="setting-check">
+      <input type="checkbox" id="rememberSpeed">
+      <span data-i18n="rememberSpeedLabel">Remember last playback speed</span>
+    </label>
+    <div class="shortcut-list">
+      <div class="shortcut-row">
+        <span data-i18n="shortcutFasterLabel">Speed up (+0.25×)</span>
+        <button type="button" class="key-btn" data-action="faster">C</button>
+      </div>
+      <div class="shortcut-row">
+        <span data-i18n="shortcutSlowerLabel">Slow down (−0.25×)</span>
+        <button type="button" class="key-btn" data-action="slower">Z</button>
+      </div>
+      <div class="shortcut-row">
+        <span data-i18n="shortcutResetLabel">Reset (1×)</span>
+        <button type="button" class="key-btn" data-action="reset">X</button>
+      </div>
+    </div>
+    <div id="shortcutStatus" class="status" role="status" aria-live="polite"></div>
+    <button type="button" id="resetShortcuts" data-i18n="resetShortcutsButton">Reset shortcuts to default</button>
+  </details>
+
+  <script src="settings.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

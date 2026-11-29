@@ -9,7 +9,12 @@
     "message": "再生速度"
   },
   "shortcutHint": {
-    "message": "ショートカット: Z 減速　C 加速　X リセット"
+    "message": "ショートカット: $SLOWER$ 減速　$FASTER$ 加速　$RESET$ リセット",
+    "placeholders": {
+      "slower": { "content": "$1" },
+      "faster": { "content": "$2" },
+      "reset": { "content": "$3" }
+    }
   },
   "decreaseSpeed": {
     "message": "減速（−0.25×）"
@@ -19,5 +24,29 @@
   },
   "resetSpeed": {
     "message": "速度をリセット（1×）"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "rememberSpeedLabel": {
+    "message": "前回の再生速度を記憶する"
+  },
+  "shortcutFasterLabel": {
+    "message": "加速（+0.25×）"
+  },
+  "shortcutSlowerLabel": {
+    "message": "減速（−0.25×）"
+  },
+  "shortcutResetLabel": {
+    "message": "リセット（1×）"
+  },
+  "pressAnyKey": {
+    "message": "キーを入力…"
+  },
+  "shortcutConflict": {
+    "message": "このキーは別の操作に割り当て済みです"
+  },
+  "resetShortcutsButton": {
+    "message": "ショートカットを初期化"
   }
 }

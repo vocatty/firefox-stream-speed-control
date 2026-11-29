@@ -6,10 +6,10 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 
 ## Features
 
-- **Keyboard shortcuts**: Speed up, slow down, or reset with a single keystroke—no mouse needed
+- **Customizable keyboard shortcuts**: Speed up, slow down, or reset with a single keystroke—or rebind them to any key or modifier combo in **Settings** (applies immediately)
 - **Toolbar popup**: Click the toolbar icon to fine-tune with `−` / `＋`, or jump directly to `1.25×`, `1.5×`, `1.75×`, or `2×`
 - **0.25× to 4× range**: Adjusts in `0.25×` increments
-- **Persistent speed**: Remembers your last chosen speed via `browser.storage.local`
+- **Optional persistent speed**: Enabled by default to remember your last speed via `browser.storage.local`; turn it off to always start new videos at `1×`
 - **On-screen overlay**: Briefly displays the current speed in the top-right corner (works in fullscreen and Shadow DOM players)
 - **Auto-maintain speed**: Automatically reapplies your chosen speed if the site resets it after ads, episode transitions, or seeking
 - **Multi-language UI**: Automatically follows your Firefox language (`en`, `zh_TW`, `zh_CN`, `ja`, `ko`)
@@ -17,31 +17,31 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 ## Usage
 
 1. Install the extension, open **Disney+** or **Prime Video**, and start playing any video.
-2. Adjust playback speed using keyboard shortcuts:
+2. Adjust playback speed using keyboard shortcuts (defaults):
 
-| Key | Action |
+| Default Key | Action |
 | --- | --- |
 | `C` | Speed up (`+0.25×`) |
 | `Z` | Slow down (`−0.25×`) |
 | `X` | Reset to `1×` |
 
-3. You can also click the extension icon in the browser toolbar to adjust the speed with buttons.
+3. Click the extension icon in the toolbar to adjust speed with buttons, or expand **Settings** to toggle **Remember last playback speed**, customize each shortcut (press `Esc` to cancel), or restore defaults.
 
 ## Notes
 
 - Shortcuts are disabled while typing in input fields (`input`, `textarea`, or `contenteditable` elements).
-- This extension takes priority over the `C`, `Z`, and `X` keys, overriding built-in player shortcuts bound to them (such as `C` for subtitles on Prime Video). Use the on-screen player controls for those actions instead.
+- Assigned shortcuts (default: `C`, `Z`, `X`) take priority over built-in player hotkeys (such as `C` for subtitles on Prime Video). You can rebind them anytime in **Settings** to avoid conflicts.
 - Runs only on Disney+ and Prime Video domains.
 
 ## Privacy
 
-This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to remember your last selected playback speed.
+This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to store your shortcut preferences and (when enabled) your last selected playback speed.
 
 ## Local Development & Packaging
 
 1. Open `about:debugging#/runtime/this-firefox` in Firefox.
 2. Click **Load Temporary Add-on…** and select `manifest.json` in the repository root.
-3. To package for Mozilla Add-ons (AMO), zip `manifest.json`, `content.js`, `popup.html`, `popup.js`, and `_locales/` (excluding `.git/`, `docs/`, `README.md`, and any existing archive files).
+3. To package for Mozilla Add-ons (AMO), zip `manifest.json`, `settings.js`, `content.js`, `popup.html`, `popup.js`, `icons/`, and `_locales/` (excluding `.git/`, `docs/`, `README.md`, and any existing archive files).
 
 ## License
 

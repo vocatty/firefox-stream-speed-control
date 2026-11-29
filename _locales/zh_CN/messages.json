@@ -9,7 +9,12 @@
     "message": "视频速度"
   },
   "shortcutHint": {
-    "message": "快捷键： Z 减速　C 加速　X 重置"
+    "message": "快捷键：$SLOWER$ 减速　$FASTER$ 加速　$RESET$ 重置",
+    "placeholders": {
+      "slower": { "content": "$1" },
+      "faster": { "content": "$2" },
+      "reset": { "content": "$3" }
+    }
   },
   "decreaseSpeed": {
     "message": "减速（−0.25×）"
@@ -19,5 +24,29 @@
   },
   "resetSpeed": {
     "message": "重置速度（1×）"
+  },
+  "settingsTitle": {
+    "message": "设置"
+  },
+  "rememberSpeedLabel": {
+    "message": "自动记住上次播放速度"
+  },
+  "shortcutFasterLabel": {
+    "message": "加速（+0.25×）"
+  },
+  "shortcutSlowerLabel": {
+    "message": "减速（−0.25×）"
+  },
+  "shortcutResetLabel": {
+    "message": "重置（1×）"
+  },
+  "pressAnyKey": {
+    "message": "请按按键…"
+  },
+  "shortcutConflict": {
+    "message": "该快捷键已被其他功能占用"
+  },
+  "resetShortcutsButton": {
+    "message": "重置快捷键为默认值"
   }
 }

@@ -9,7 +9,12 @@
     "message": "재생 속도"
   },
   "shortcutHint": {
-    "message": "단축키: Z 느리게 · C 빠르게 · X 초기화"
+    "message": "단축키: $SLOWER$ 느리게 · $FASTER$ 빠르게 · $RESET$ 초기화",
+    "placeholders": {
+      "slower": { "content": "$1" },
+      "faster": { "content": "$2" },
+      "reset": { "content": "$3" }
+    }
   },
   "decreaseSpeed": {
     "message": "느리게 (−0.25×)"
@@ -19,5 +24,29 @@
   },
   "resetSpeed": {
     "message": "속도 초기화 (1×)"
+  },
+  "settingsTitle": {
+    "message": "설정"
+  },
+  "rememberSpeedLabel": {
+    "message": "마지막 재생 속도 기억"
+  },
+  "shortcutFasterLabel": {
+    "message": "빠르게 (+0.25×)"
+  },
+  "shortcutSlowerLabel": {
+    "message": "느리게 (−0.25×)"
+  },
+  "shortcutResetLabel": {
+    "message": "초기화 (1×)"
+  },
+  "pressAnyKey": {
+    "message": "키 입력…"
+  },
+  "shortcutConflict": {
+    "message": "이미 다른 기능에 지정된 단축키입니다"
+  },
+  "resetShortcutsButton": {
+    "message": "단축키 기본값 복원"
   }
 }

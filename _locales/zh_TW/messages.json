@@ -9,7 +9,12 @@
     "message": "影片速度"
   },
   "shortcutHint": {
-    "message": "快捷鍵： Z 減速　C 加速　X 還原"
+    "message": "快捷鍵：$SLOWER$ 減速　$FASTER$ 加速　$RESET$ 還原",
+    "placeholders": {
+      "slower": { "content": "$1" },
+      "faster": { "content": "$2" },
+      "reset": { "content": "$3" }
+    }
   },
   "decreaseSpeed": {
     "message": "減速（−0.25×）"
@@ -19,5 +24,29 @@
   },
   "resetSpeed": {
     "message": "還原速度（1×）"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "rememberSpeedLabel": {
+    "message": "自動記住上次播放速度"
+  },
+  "shortcutFasterLabel": {
+    "message": "加速（+0.25×）"
+  },
+  "shortcutSlowerLabel": {
+    "message": "減速（−0.25×）"
+  },
+  "shortcutResetLabel": {
+    "message": "還原（1×）"
+  },
+  "pressAnyKey": {
+    "message": "請按按鍵…"
+  },
+  "shortcutConflict": {
+    "message": "此快捷鍵已被其他功能使用"
+  },
+  "resetShortcutsButton": {
+    "message": "重設快捷鍵為預設值"
   }
 }
