@@ -11,9 +11,15 @@
   "shortcutHint": {
     "message": "Shortcuts: $SLOWER$ slower · $FASTER$ faster · $RESET$ reset",
     "placeholders": {
-      "slower": { "content": "$1" },
-      "faster": { "content": "$2" },
-      "reset": { "content": "$3" }
+      "slower": {
+        "content": "$1"
+      },
+      "faster": {
+        "content": "$2"
+      },
+      "reset": {
+        "content": "$3"
+      }
     }
   },
   "decreaseSpeed": {
@@ -48,5 +54,20 @@
   },
   "resetShortcutsButton": {
     "message": "Reset shortcuts to default"
+  },
+  "donateTitle": {
+    "message": "Support development"
+  },
+  "donateTaiwan": {
+    "message": "Taiwan (ECPay)"
+  },
+  "donateTaiwanTitle": {
+    "message": "Donation link for users in Taiwan (ECPay)"
+  },
+  "donateKofi": {
+    "message": "Ko-fi"
+  },
+  "donateKofiTitle": {
+    "message": "Ko-fi (outside Taiwan only, due to PayPal restrictions on domestic transfers in Taiwan)"
   }
 }

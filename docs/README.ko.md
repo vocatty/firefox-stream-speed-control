@@ -4,6 +4,8 @@
 
 **Disney+** 및 **Prime Video**에서 동영상 재생 속도를 자유롭게 조절할 수 있는 가벼운 Firefox 확장 기능입니다. 다큐멘터리를 빠르게 시청하거나 외국어 드라마의 대사를 천천히 듣고 싶을 때, 재생 화면을 벗어나지 않고 즉시 배속을 변경할 수 있습니다.
 
+**👉 [Firefox 부가 기능 스토어에서 설치](https://addons.mozilla.org/firefox/addon/%E4%B8%B2%E6%B5%81%E5%BD%B1%E7%89%87%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6/)**
+
 ## 주요 기능
 
 - **사용자 지정 단축키**: 기본 단축키 외에도 툴바 팝업의 ‘설정’에서 단일 키 또는 조합 키로 자유롭게 변경 가능(변경 즉시 적용)
@@ -42,6 +44,14 @@
 1. Firefox에서 `about:debugging#/runtime/this-firefox`를 엽니다.
 2. **임시 부가 기능 로드…**를 클릭하고 저장소 루트의 `manifest.json`을 선택합니다.
 3. Mozilla Add-ons (AMO) 업로드용으로 패키징할 때는 `manifest.json`, `settings.js`, `content.js`, `popup.html`, `popup.js`, `icons/`, `_locales/`를 `.zip`으로 압축하세요(`.git/`, `docs/`, `README.md` 및 기존 압축 파일은 제외).
+
+## 개발 후원 (Donate)
+
+이 확장 기능은 완전 무료이며 유료 기능이 없습니다. 도움이 되셨다면 자발적인 후원을 환영합니다:
+
+- **Ko-fi (대만 외 지역)**: [https://ko-fi.com/Z1J32BHRUX](https://ko-fi.com/Z1J32BHRUX)
+  *(참고: PayPal의 대만 국내 송금 규정으로 인해 Ko-fi는 대만 외 지역 사용자만 이용할 수 있습니다.)*
+- **대만 사용자 전용 (ECPay)**: [https://p.ecpay.com.tw/DAD8CD5](https://p.ecpay.com.tw/DAD8CD5)
 
 ## 라이선스
 

@@ -11,9 +11,15 @@
   "shortcutHint": {
     "message": "快捷鍵：$SLOWER$ 減速　$FASTER$ 加速　$RESET$ 還原",
     "placeholders": {
-      "slower": { "content": "$1" },
-      "faster": { "content": "$2" },
-      "reset": { "content": "$3" }
+      "slower": {
+        "content": "$1"
+      },
+      "faster": {
+        "content": "$2"
+      },
+      "reset": {
+        "content": "$3"
+      }
     }
   },
   "decreaseSpeed": {
@@ -48,5 +54,20 @@
   },
   "resetShortcutsButton": {
     "message": "重設快捷鍵為預設值"
+  },
+  "donateTitle": {
+    "message": "支持開發"
+  },
+  "donateTaiwan": {
+    "message": "台灣贊助（綠界）"
+  },
+  "donateTaiwanTitle": {
+    "message": "台灣地區專用贊助管道（綠界 ECPay）"
+  },
+  "donateKofi": {
+    "message": "Ko-fi"
+  },
+  "donateKofiTitle": {
+    "message": "Ko-fi（受限於 PayPal 台灣境內轉帳規定，僅供非台灣地區使用者贊助）"
   }
 }

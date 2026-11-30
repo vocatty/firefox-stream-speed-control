@@ -11,9 +11,15 @@
   "shortcutHint": {
     "message": "ショートカット: $SLOWER$ 減速　$FASTER$ 加速　$RESET$ リセット",
     "placeholders": {
-      "slower": { "content": "$1" },
-      "faster": { "content": "$2" },
-      "reset": { "content": "$3" }
+      "slower": {
+        "content": "$1"
+      },
+      "faster": {
+        "content": "$2"
+      },
+      "reset": {
+        "content": "$3"
+      }
     }
   },
   "decreaseSpeed": {
@@ -48,5 +54,20 @@
   },
   "resetShortcutsButton": {
     "message": "ショートカットを初期化"
+  },
+  "donateTitle": {
+    "message": "開発を支援"
+  },
+  "donateTaiwan": {
+    "message": "台湾向け（ECPay）"
+  },
+  "donateTaiwanTitle": {
+    "message": "台湾在住の方専用の寄付リンク（ECPay）"
+  },
+  "donateKofi": {
+    "message": "Ko-fi"
+  },
+  "donateKofiTitle": {
+    "message": "Ko-fi（PayPal の台湾国内送金規制により、台湾以外の方のみご利用いただけます）"
   }
 }

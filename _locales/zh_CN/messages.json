@@ -11,9 +11,15 @@
   "shortcutHint": {
     "message": "快捷键：$SLOWER$ 减速　$FASTER$ 加速　$RESET$ 重置",
     "placeholders": {
-      "slower": { "content": "$1" },
-      "faster": { "content": "$2" },
-      "reset": { "content": "$3" }
+      "slower": {
+        "content": "$1"
+      },
+      "faster": {
+        "content": "$2"
+      },
+      "reset": {
+        "content": "$3"
+      }
     }
   },
   "decreaseSpeed": {
@@ -48,5 +54,20 @@
   },
   "resetShortcutsButton": {
     "message": "重置快捷键为默认值"
+  },
+  "donateTitle": {
+    "message": "支持开发"
+  },
+  "donateTaiwan": {
+    "message": "台湾赞助（绿界）"
+  },
+  "donateTaiwanTitle": {
+    "message": "台湾地区专用赞助渠道（绿界 ECPay）"
+  },
+  "donateKofi": {
+    "message": "Ko-fi"
+  },
+  "donateKofiTitle": {
+    "message": "Ko-fi（受 PayPal 台湾境内转账规定限制，仅供非台湾地区用户赞助）"
   }
 }

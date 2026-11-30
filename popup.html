@@ -18,6 +18,10 @@
   .key-btn.recording { background: #e0e7ff; border-color: #4f46e5; color: #312e81; }
   .status { min-height: 15px; font-size: 11px; color: #dc2626; margin: 2px 0 6px; }
   #resetShortcuts { width: 100%; padding: 5px 8px; font-size: 12px; }
+  .donate { border-top: 1px solid #e5e7eb; margin-top: 8px; padding-top: 8px; font-size: 11px; color: #6b7280; }
+  .donate-links { display: flex; gap: 6px; margin-top: 4px; }
+  .donate-links a { flex: 1; text-align: center; padding: 4px 0; border-radius: 6px; background: #fef3c7; color: #92400e; text-decoration: none; font-weight: 600; }
+  .donate-links a:hover { background: #fde68a; }
 </style>
 </head>
 <body>
@@ -53,6 +57,14 @@
     <div id="shortcutStatus" class="status" role="status" aria-live="polite"></div>
     <button type="button" id="resetShortcuts" data-i18n="resetShortcutsButton">Reset shortcuts to default</button>
   </details>
+
+  <div class="donate">
+    <span data-i18n="donateTitle">Support development</span>
+    <div class="donate-links">
+      <a href="https://p.ecpay.com.tw/DAD8CD5" target="_blank" rel="noopener noreferrer" data-i18n="donateTaiwan" data-i18n-title="donateTaiwanTitle">Taiwan (ECPay)</a>
+      <a href="https://ko-fi.com/Z1J32BHRUX" target="_blank" rel="noopener noreferrer" data-i18n="donateKofi" data-i18n-title="donateKofiTitle">Ko-fi</a>
+    </div>
+  </div>
 
   <script src="settings.js"></script>
   <script src="popup.js"></script>

@@ -11,9 +11,15 @@
   "shortcutHint": {
     "message": "단축키: $SLOWER$ 느리게 · $FASTER$ 빠르게 · $RESET$ 초기화",
     "placeholders": {
-      "slower": { "content": "$1" },
-      "faster": { "content": "$2" },
-      "reset": { "content": "$3" }
+      "slower": {
+        "content": "$1"
+      },
+      "faster": {
+        "content": "$2"
+      },
+      "reset": {
+        "content": "$3"
+      }
     }
   },
   "decreaseSpeed": {
@@ -48,5 +54,20 @@
   },
   "resetShortcutsButton": {
     "message": "단축키 기본값 복원"
+  },
+  "donateTitle": {
+    "message": "개발 후원"
+  },
+  "donateTaiwan": {
+    "message": "대만 후원 (ECPay)"
+  },
+  "donateTaiwanTitle": {
+    "message": "대만 사용자 전용 후원 링크 (ECPay)"
+  },
+  "donateKofi": {
+    "message": "Ko-fi"
+  },
+  "donateKofiTitle": {
+    "message": "Ko-fi (PayPal의 대만 국내 송금 규정으로 인해 대만 외 지역 사용자 전용)"
   }
 }

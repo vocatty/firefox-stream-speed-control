@@ -4,6 +4,8 @@
 
 一款轻量级的 Firefox 附加组件，让你在 **Disney+** 与 **Prime Video** 上自由调整视频播放速度。无论是快速看完教学纪录片、复习外语剧集，还是放慢速度听清台词，都可以在播放过程中即时切换，无需离开视频页面。
 
+**👉 [从 Firefox 附加组件商店安装](https://addons.mozilla.org/firefox/addon/%E4%B8%B2%E6%B5%81%E5%BD%B1%E7%89%87%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6/)**
+
 ## 功能特色
 
 - **自定义快捷键**：默认按键即可加速、减速或重置，也可在工具栏面板的“设置”中自定义为单键或组合键，修改后立即生效
@@ -42,6 +44,14 @@
 1. 在 Firefox 中打开 `about:debugging#/runtime/this-firefox`。
 2. 点击“**临时载入附加组件…**”，选择根目录的 `manifest.json`。
 3. 如需打包上传至 Mozilla Add-ons (AMO)，请将 `manifest.json`、`settings.js`、`content.js`、`popup.html`、`popup.js`、`icons/` 与 `_locales/` 压缩为 `.zip`（排除 `.git/`、`docs/`、`README.md` 及已有压缩包）。
+
+## 支持开发（Donate）
+
+本附加组件完全免费，没有任何付费功能。如果觉得对你有帮助，欢迎自愿小额赞助支持维护：
+
+- **台湾地区专用（绿界 ECPay）**：[https://p.ecpay.com.tw/DAD8CD5](https://p.ecpay.com.tw/DAD8CD5)
+- **Ko-fi（非台湾地区使用）**：[https://ko-fi.com/Z1J32BHRUX](https://ko-fi.com/Z1J32BHRUX)
+  *（注：受 PayPal 台湾境内转账规定限制，Ko-fi 仅供非台湾地区用户赞助。）*
 
 ## 许可协议
 

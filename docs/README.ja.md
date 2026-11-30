@@ -4,6 +4,8 @@
 
 **Disney+** と **Prime Video** で動画の再生速度を自由に調整できる軽量な Firefox 拡張機能です。ドキュメンタリーを効率よく視聴したいときや、外国語ドラマのセリフをゆっくり聞き取りたいときに、動画ページを離れずリアルタイムで再生速度を切り替えられます。
 
+**👉 [Firefox アドオンストアからインストール](https://addons.mozilla.org/firefox/addon/%E4%B8%B2%E6%B5%81%E5%BD%B1%E7%89%87%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6/)**
+
 ## 主な機能
 
 - **カスタマイズ可能なショートカット**：デフォルトキーでの操作に加え、ツールバーパネルの「設定」から単一キーや組み合わせキーへ自由に変更可能（変更は即座に反映）
@@ -42,6 +44,14 @@
 1. Firefox で `about:debugging#/runtime/this-firefox` を開きます。
 2. 「**一時的なアドオンを読み込む…**」をクリックし、リポジトリ直下の `manifest.json` を選択します。
 3. Mozilla Add-ons (AMO) へアップロードする場合は、`manifest.json`・`settings.js`・`content.js`・`popup.html`・`popup.js`・`icons/`・`_locales/` を `.zip` にまとめてください（`.git/`・`docs/`・`README.md` および既存のアーカイブファイルは除外します）。
+
+## 開発の支援（寄付）
+
+本拡張機能は完全無料で、有料機能は一切ありません。お役に立てましたら、任意でのご支援を歓迎します：
+
+- **Ko-fi（台湾以外の方）**：[https://ko-fi.com/Z1J32BHRUX](https://ko-fi.com/Z1J32BHRUX)
+  *（注：PayPal の台湾国内送金規制により、Ko-fi は台湾以外の方のみご利用いただけます。）*
+- **台湾在住の方専用（ECPay）**：[https://p.ecpay.com.tw/DAD8CD5](https://p.ecpay.com.tw/DAD8CD5)
 
 ## ライセンス
 
