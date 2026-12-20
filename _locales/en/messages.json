@@ -34,9 +34,6 @@
   "settingsTitle": {
     "message": "Settings"
   },
-  "rememberSpeedLabel": {
-    "message": "Remember last speed (per site)"
-  },
   "shortcutFasterLabel": {
     "message": "Speed up (+0.25×)"
   },

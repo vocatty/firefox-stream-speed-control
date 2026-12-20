@@ -34,9 +34,6 @@
   "settingsTitle": {
     "message": "設定"
   },
-  "rememberSpeedLabel": {
-    "message": "前回の再生速度を記憶（サイトごと）"
-  },
   "shortcutFasterLabel": {
     "message": "加速（+0.25×）"
   },

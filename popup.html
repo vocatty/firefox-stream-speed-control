@@ -11,8 +11,7 @@
   #hint { display: block; color: #6b7280; font-size: 11px; margin-bottom: 8px; }
   details { border-top: 1px solid #e5e7eb; padding-top: 8px; }
   summary { cursor: pointer; font-weight: 600; font-size: 12px; color: #374151; user-select: none; }
-  .setting-check { display: flex; align-items: center; gap: 6px; margin: 8px 0; cursor: pointer; font-size: 12px; }
-  .shortcut-list { display: flex; flex-direction: column; gap: 6px; margin: 6px 0; }
+  .shortcut-list { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 6px; }
   .shortcut-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; }
   .key-btn { flex: 0 0 auto; min-width: 82px; padding: 4px 8px; font-size: 12px; font-weight: 600; text-align: center; }
   .key-btn.recording { background: #e0e7ff; border-color: #4f46e5; color: #312e81; }
@@ -36,10 +35,6 @@
 
   <details id="settingsPanel">
     <summary data-i18n="settingsTitle">Settings</summary>
-    <label class="setting-check">
-      <input type="checkbox" id="rememberSpeed">
-      <span data-i18n="rememberSpeedLabel">Remember last playback speed</span>
-    </label>
     <div class="shortcut-list">
       <div class="shortcut-row">
         <span data-i18n="shortcutFasterLabel">Speed up (+0.25×)</span>

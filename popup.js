@@ -5,7 +5,6 @@ let recordingAction = null;
 
 const label = document.getElementById("label");
 const hint = document.getElementById("hint");
-const rememberCheckbox = document.getElementById("rememberSpeed");
 const statusEl = document.getElementById("shortcutStatus");
 const keyButtons = Array.from(document.querySelectorAll(".key-btn"));
 
@@ -67,7 +66,6 @@ function stopRecording() {
 async function send(s) {
   speed = Math.min(4, Math.max(0.25, Math.round(s * 100) / 100));
   renderSpeed();
-  // 速度由各網站的 content script 依網站分別儲存
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   if (tab) browser.tabs.sendMessage(tab.id, { type: "setSpeed", speed }).catch(() => {});
 }
@@ -83,18 +81,6 @@ document.getElementById("reset").onclick = () => send(1);
   b.textContent = s + "×";
   b.onclick = () => send(s);
   document.getElementById("presets").appendChild(b);
-});
-
-rememberCheckbox.addEventListener("change", () => {
-  settings.rememberSpeed = rememberCheckbox.checked;
-  browser.storage.local.set({ rememberSpeed: settings.rememberSpeed });
-  if (!settings.rememberSpeed) {
-    // 清除所有網站的速度紀錄（含舊版共用的 speed）
-    browser.storage.local.get(null).then((all) => {
-      const keys = Object.keys(all).filter((k) => k === "speed" || k.startsWith("speed:"));
-      if (keys.length) browser.storage.local.remove(keys);
-    });
-  }
 });
 
 keyButtons.forEach((btn) => {
@@ -145,12 +131,11 @@ document.getElementById("resetShortcuts").addEventListener("click", () => {
 });
 
 async function init() {
-  const stored = await browser.storage.local.get(["rememberSpeed", "shortcuts"]);
+  const stored = await browser.storage.local.get("shortcuts");
   settings = S.normalizeSettings(stored);
-  rememberCheckbox.checked = settings.rememberSpeed;
   renderShortcuts();
 
-  // 優先同步當前分頁實際速度（關閉「自動記住速度」時尤其重要）
+  // 同步當前分頁實際速度
   try {
     const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
     if (tab) {

@@ -34,9 +34,6 @@
   "settingsTitle": {
     "message": "설정"
   },
-  "rememberSpeedLabel": {
-    "message": "마지막 재생 속도 기억 (사이트별)"
-  },
   "shortcutFasterLabel": {
     "message": "빠르게 (+0.25×)"
   },

@@ -1,8 +1,7 @@
 (() => {
   const S = globalThis.StreamSpeedSettings;
   const STEP = 0.25, MIN = 0.25, MAX = 4;
-  // 每個網站獨立記住速度（例如 speed:primevideo、speed:disneyplus）
-  const SPEED_KEY = S.speedStorageKey(location.hostname);
+  // 各分頁（網頁）獨立速度，每次開啟網站皆從預設 1× 開始
   let speed = 1;
   let settings = S.normalizeSettings({});
   let videos = [];
@@ -14,31 +13,17 @@
     return Math.min(MAX, Math.max(MIN, Math.round(s * 100) / 100));
   }
 
-  function saveSpeed() {
-    if (settings.rememberSpeed) browser.storage.local.set({ [SPEED_KEY]: speed });
-  }
-
-  // 載入設定與（若開啟自動記住速度）此網站上次使用的速度
-  browser.storage.local.get([SPEED_KEY, "rememberSpeed", "shortcuts"]).then((r) => {
+  // 載入快捷鍵設定，並掃描頁面影片
+  browser.storage.local.get("shortcuts").then((r) => {
     settings = S.normalizeSettings(r);
-    if (settings.rememberSpeed && r && typeof r[SPEED_KEY] === "number") {
-      speed = clampSpeed(r[SPEED_KEY]);
-    }
     refresh();
   });
 
-  // 即時同步設定變更（免重整頁面）
+  // 即時同步快捷鍵變更（免重整頁面）
   browser.storage.onChanged.addListener((changes, area) => {
     if (area !== "local") return;
-    if (changes.rememberSpeed) {
-      settings.rememberSpeed = typeof changes.rememberSpeed.newValue === "boolean"
-        ? changes.rememberSpeed.newValue
-        : true;
-      if (settings.rememberSpeed && videos.length) saveSpeed();
-    }
     if (changes.shortcuts) {
       settings = S.normalizeSettings({
-        rememberSpeed: settings.rememberSpeed,
         shortcuts: changes.shortcuts.newValue
       });
     }
@@ -73,7 +58,6 @@
 
   function setSpeed(s) {
     speed = clampSpeed(s);
-    saveSpeed();
     refresh();
     showOverlay();
   }

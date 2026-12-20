@@ -11,9 +11,9 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 - **Customizable keyboard shortcuts**: Speed up, slow down, or reset with a single keystroke—or rebind them to any key or modifier combo in **Settings** (applies immediately)
 - **Toolbar popup**: Click the toolbar icon to fine-tune with `−` / `＋`, or jump directly to `1.25×`, `1.5×`, `1.75×`, or `2×`
 - **0.25× to 4× range**: Adjusts in `0.25×` increments
-- **Optional persistent speed**: Enabled by default; Disney+ and Prime Video each remember their **own** speed (e.g. Prime Video 1.5×, Disney+ 1.25×); turn it off to always start new videos at `1×`
+- **Independent per-page control**: Each tab and website keeps its own independent playback speed (e.g., Prime Video at `1.5×` while Disney+ stays at `1.25×`)
 - **On-screen overlay**: Briefly displays the current speed in the top-right corner (works in fullscreen and Shadow DOM players)
-- **Auto-maintain speed**: Automatically reapplies your chosen speed if the site resets it after ads, episode transitions, or seeking
+- **Starts at 1×, persists during continuous playback**: Every newly opened or reloaded site starts at the default `1×`; your chosen speed is maintained within the same page across continuous playback (next episode, after ads, or seeking)
 - **Multi-language UI**: Automatically follows your Firefox language (`en`, `zh_TW`, `zh_CN`, `ja`, `ko`)
 
 ## Usage
@@ -27,7 +27,7 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 | `Z` | Slow down (`−0.25×`) |
 | `X` | Reset to `1×` |
 
-3. Click the extension icon in the toolbar to adjust speed with buttons, or expand **Settings** to toggle **Remember last playback speed**, customize each shortcut (press `Esc` to cancel), or restore defaults.
+3. Click the extension icon in the toolbar to adjust speed with buttons, or expand **Settings** to customize each shortcut (press `Esc` to cancel) or restore defaults.
 
 ## Notes
 
@@ -37,7 +37,7 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 
 ## Privacy
 
-This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to store your shortcut preferences and (when enabled) your last selected playback speed.
+This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to store your shortcut preferences.
 
 ## Local Development & Packaging
 
