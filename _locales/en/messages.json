@@ -35,7 +35,7 @@
     "message": "Settings"
   },
   "rememberSpeedLabel": {
-    "message": "Remember last playback speed"
+    "message": "Remember last speed (per site)"
   },
   "shortcutFasterLabel": {
     "message": "Speed up (+0.25×)"

@@ -67,9 +67,7 @@ function stopRecording() {
 async function send(s) {
   speed = Math.min(4, Math.max(0.25, Math.round(s * 100) / 100));
   renderSpeed();
-  if (settings.rememberSpeed) {
-    browser.storage.local.set({ speed });
-  }
+  // 速度由各網站的 content script 依網站分別儲存
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   if (tab) browser.tabs.sendMessage(tab.id, { type: "setSpeed", speed }).catch(() => {});
 }
@@ -89,11 +87,13 @@ document.getElementById("reset").onclick = () => send(1);
 
 rememberCheckbox.addEventListener("change", () => {
   settings.rememberSpeed = rememberCheckbox.checked;
-  if (settings.rememberSpeed) {
-    browser.storage.local.set({ rememberSpeed: true, speed });
-  } else {
-    browser.storage.local.set({ rememberSpeed: false });
-    browser.storage.local.remove("speed");
+  browser.storage.local.set({ rememberSpeed: settings.rememberSpeed });
+  if (!settings.rememberSpeed) {
+    // 清除所有網站的速度紀錄（含舊版共用的 speed）
+    browser.storage.local.get(null).then((all) => {
+      const keys = Object.keys(all).filter((k) => k === "speed" || k.startsWith("speed:"));
+      if (keys.length) browser.storage.local.remove(keys);
+    });
   }
 });
 
@@ -145,27 +145,21 @@ document.getElementById("resetShortcuts").addEventListener("click", () => {
 });
 
 async function init() {
-  const stored = await browser.storage.local.get(["speed", "rememberSpeed", "shortcuts"]);
+  const stored = await browser.storage.local.get(["rememberSpeed", "shortcuts"]);
   settings = S.normalizeSettings(stored);
   rememberCheckbox.checked = settings.rememberSpeed;
   renderShortcuts();
 
   // 優先同步當前分頁實際速度（關閉「自動記住速度」時尤其重要）
-  let synced = false;
   try {
     const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
     if (tab) {
       const res = await browser.tabs.sendMessage(tab.id, { type: "getSpeed" });
       if (res && typeof res.speed === "number") {
         speed = res.speed;
-        synced = true;
       }
     }
   } catch (_) {}
-
-  if (!synced && settings.rememberSpeed && stored && typeof stored.speed === "number") {
-    speed = stored.speed;
-  }
   renderSpeed();
 }
 

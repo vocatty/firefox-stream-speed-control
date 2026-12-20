@@ -11,7 +11,7 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 - **Customizable keyboard shortcuts**: Speed up, slow down, or reset with a single keystroke—or rebind them to any key or modifier combo in **Settings** (applies immediately)
 - **Toolbar popup**: Click the toolbar icon to fine-tune with `−` / `＋`, or jump directly to `1.25×`, `1.5×`, `1.75×`, or `2×`
 - **0.25× to 4× range**: Adjusts in `0.25×` increments
-- **Optional persistent speed**: Enabled by default to remember your last speed via `browser.storage.local`; turn it off to always start new videos at `1×`
+- **Optional persistent speed**: Enabled by default; Disney+ and Prime Video each remember their **own** speed (e.g. Prime Video 1.5×, Disney+ 1.25×); turn it off to always start new videos at `1×`
 - **On-screen overlay**: Briefly displays the current speed in the top-right corner (works in fullscreen and Shadow DOM players)
 - **Auto-maintain speed**: Automatically reapplies your chosen speed if the site resets it after ads, episode transitions, or seeking
 - **Multi-language UI**: Automatically follows your Firefox language (`en`, `zh_TW`, `zh_CN`, `ja`, `ko`)

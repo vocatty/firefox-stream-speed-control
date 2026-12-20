@@ -139,8 +139,23 @@
     return parts.join("+");
   }
 
+  // 依網站區分速度（Disney+ 與 Prime Video 各自獨立）
+  function siteKey(hostname) {
+    const h = String(hostname || "").toLowerCase().replace(/\.$/, "");
+    if (/(^|\.)disneyplus\.com$/.test(h)) return "disneyplus";
+    if (/(^|\.)primevideo\.com$/.test(h) || /(^|\.)amazon\.[a-z.]+$/.test(h)) return "primevideo";
+    const parts = h.split(".").filter(Boolean);
+    return parts.slice(-2).join(".") || "default";
+  }
+
+  function speedStorageKey(hostname) {
+    return "speed:" + siteKey(hostname);
+  }
+
   const api = {
     DEFAULT_SHORTCUTS,
+    siteKey,
+    speedStorageKey,
     defaultShortcuts,
     isModifierOnlyCode,
     normalizeBinding,

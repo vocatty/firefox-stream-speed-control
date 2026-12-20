@@ -35,7 +35,7 @@
     "message": "设置"
   },
   "rememberSpeedLabel": {
-    "message": "自动记住上次播放速度"
+    "message": "自动记住上次播放速度（各网站独立）"
   },
   "shortcutFasterLabel": {
     "message": "加速（+0.25×）"
