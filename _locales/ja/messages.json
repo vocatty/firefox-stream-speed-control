@@ -66,5 +66,26 @@
   },
   "donateKofiTitle": {
     "message": "Ko-fi（PayPal の台湾国内送金規制により、台湾以外の方のみご利用いただけます）"
+  },
+  "customSitesTitle": {
+    "message": "カスタムサイト（オンデマンド許可）"
+  },
+  "customSitePlaceholder": {
+    "message": "例: youtube.com"
+  },
+  "addSiteButton": {
+    "message": "追加"
+  },
+  "removeSiteTitle": {
+    "message": "削除"
+  },
+  "invalidSiteError": {
+    "message": "有効なドメインを入力してください（例: youtube.com）。"
+  },
+  "builtinSiteNotice": {
+    "message": "Disney+ と Prime Video は標準で対応しています。"
+  },
+  "permissionDeniedError": {
+    "message": "サイトのアクセス許可が得られませんでした。"
   }
 }

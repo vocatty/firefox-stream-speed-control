@@ -14,6 +14,7 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 - **Independent per-page control**: Each tab and website keeps its own independent playback speed (e.g., Prime Video at `1.5×` while Disney+ stays at `1.25×`)
 - **On-screen overlay**: Briefly displays the current speed in the top-right corner (works in fullscreen and Shadow DOM players)
 - **Starts at 1×, persists during continuous playback**: Every newly opened or reloaded site starts at the default `1×`; your chosen speed is maintained within the same page across continuous playback (next episode, after ads, or seeking)
+- **Custom sites (on-demand permission)**: Runs on Disney+ and Prime Video by default; you can add extra video sites (e.g. `youtube.com`) in **Settings**, requesting permission only for that specific domain and revoking it on removal
 - **Multi-language UI**: Automatically follows your Firefox language (`en`, `zh_TW`, `zh_CN`, `ja`, `ko`)
 
 ## Usage
@@ -33,17 +34,17 @@ A lightweight Firefox extension that lets you freely adjust video playback speed
 
 - Shortcuts are disabled while typing in input fields (`input`, `textarea`, or `contenteditable` elements).
 - Assigned shortcuts (default: `C`, `Z`, `X`) take priority over built-in player hotkeys (such as `C` for subtitles on Prime Video). You can rebind them anytime in **Settings** to avoid conflicts.
-- Runs only on Disney+ and Prime Video domains.
+- Runs only on Disney+ and Prime Video by default; other sites only run if you explicitly add and grant permission in **Settings**.
 
 ## Privacy
 
-This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to store your shortcut preferences.
+This extension collects no personal data and makes no external network requests. It only uses the browser's local storage (`storage`) to store your shortcut preferences and custom site list.
 
 ## Local Development & Packaging
 
 1. Open `about:debugging#/runtime/this-firefox` in Firefox.
 2. Click **Load Temporary Add-on…** and select `manifest.json` in the repository root.
-3. To package for Mozilla Add-ons (AMO), zip `manifest.json`, `settings.js`, `content.js`, `popup.html`, `popup.js`, `icons/`, and `_locales/` (excluding `.git/`, `docs/`, `README.md`, and any existing archive files).
+3. To package for Mozilla Add-ons (AMO), zip `manifest.json`, `background.js`, `settings.js`, `content.js`, `popup.html`, `popup.js`, `icons/`, and `_locales/` (excluding `.git/`, `docs/`, `README.md`, and any existing archive files).
 
 ## Support Development (Donate)
 

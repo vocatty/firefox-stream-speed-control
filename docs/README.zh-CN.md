@@ -14,6 +14,7 @@
 - **各网页独立控制**：每个标签页与网站的播放速度完全独立（例如 Prime Video 调为 `1.5×`、Disney+ 可同时维持 `1.25×`）
 - **画面提示**：调整速度时，视频右上角会短暂显示当前倍速（支持全屏与 Shadow DOM 播放器）
 - **默认 1×、连续播放自动维持**：每次打开或刷新网站均从默认 `1×` 开始；仅在同页面连续播放（如自动播放下一集、广告结束或拖动进度条后）自动维持你所选的速度
+- **自定义网站（按需授权）**：默认仅在 Disney+ 与 Prime Video 运行；可在“设置”中添加其他视频网站（如 `youtube.com`），仅在点击添加时向浏览器请求该单一网站权限，移除时立即撤销
 - **多语言界面**：自动跟随 Firefox 浏览器语言（繁体中文、简体中文、English、日本語、한국어）
 
 ## 使用方式
@@ -33,17 +34,17 @@
 
 - 在输入框打字时（如搜索栏、`input`、`textarea` 或可编辑区域），快捷键不会触发。
 - 本附加组件会优先拦截已设置的快捷键（默认为 `C`、`Z`、`X`），若与播放器原有快捷键冲突（例如 Prime Video 的 `C` 键切换字幕），可在“设置”中自由更换为其他按键。
-- 仅在 Disney+ 与 Prime Video 相关域名下运行。
+- 默认仅在 Disney+ 与 Prime Video 运行，其他网站仅在您于“设置”主动添加并授权后才会启用。
 
 ## 隐私说明
 
-本附加组件不收集、不传输任何个人数据，也不会连接任何外部服务器，仅使用浏览器的本地存储空间（`storage`）保存你的快捷键偏好。
+本附加组件不收集、不传输任何个人数据，也不会连接任何外部服务器，仅使用浏览器的本地存储空间（`storage`）保存你的快捷键偏好与自定义网站列表。
 
 ## 本地开发与打包
 
 1. 在 Firefox 中打开 `about:debugging#/runtime/this-firefox`。
 2. 点击“**临时载入附加组件…**”，选择根目录的 `manifest.json`。
-3. 如需打包上传至 Mozilla Add-ons (AMO)，请将 `manifest.json`、`settings.js`、`content.js`、`popup.html`、`popup.js`、`icons/` 与 `_locales/` 压缩为 `.zip`（排除 `.git/`、`docs/`、`README.md` 及已有压缩包）。
+3. 如需打包上传至 Mozilla Add-ons (AMO)，请将 `manifest.json`、`background.js`、`settings.js`、`content.js`、`popup.html`、`popup.js`、`icons/` 与 `_locales/` 压缩为 `.zip`（排除 `.git/`、`docs/`、`README.md` 及已有压缩包）。
 
 ## 支持开发（Donate）
 

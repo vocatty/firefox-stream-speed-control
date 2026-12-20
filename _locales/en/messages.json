@@ -66,5 +66,26 @@
   },
   "donateKofiTitle": {
     "message": "Ko-fi (outside Taiwan only, due to PayPal restrictions on domestic transfers in Taiwan)"
+  },
+  "customSitesTitle": {
+    "message": "Custom sites (on-demand permission)"
+  },
+  "customSitePlaceholder": {
+    "message": "e.g. youtube.com"
+  },
+  "addSiteButton": {
+    "message": "Add"
+  },
+  "removeSiteTitle": {
+    "message": "Remove"
+  },
+  "invalidSiteError": {
+    "message": "Enter a valid domain (e.g. youtube.com)."
+  },
+  "builtinSiteNotice": {
+    "message": "Disney+ and Prime Video are already built in."
+  },
+  "permissionDeniedError": {
+    "message": "Site permission was not granted."
   }
 }

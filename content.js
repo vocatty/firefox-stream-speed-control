@@ -1,4 +1,6 @@
 (() => {
+  if (globalThis.__streamSpeedLoaded) return;
+  globalThis.__streamSpeedLoaded = true;
   const S = globalThis.StreamSpeedSettings;
   const STEP = 0.25, MIN = 0.25, MAX = 4;
   // 各分頁（網頁）獨立速度，每次開啟網站皆從預設 1× 開始

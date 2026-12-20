@@ -138,8 +138,44 @@
     return parts.join("+");
   }
 
+  const BUILTIN_HOSTS = /(^|\.)(disneyplus\.com|primevideo\.com|amazon\.com)$/;
+
+  function parseCustomSite(input) {
+    let s = String(input || "").trim().toLowerCase();
+    if (!s) return null;
+    let scheme = "*";
+    const schemeMatch = s.match(/^(https?):\/\//);
+    if (schemeMatch) {
+      scheme = schemeMatch[1];
+      s = s.slice(schemeMatch[0].length);
+    } else if (s.startsWith("*://")) {
+      s = s.slice(4);
+    }
+    s = s.split(/[/?#]/)[0];
+    s = s.replace(/:\d+$/, "");
+    let explicitWildcard = false;
+    if (s.startsWith("*.")) {
+      explicitWildcard = true;
+      s = s.slice(2);
+    }
+    s = s.replace(/^\.+|\.+$/g, "");
+    if (!s || !/^[a-z0-9-]+(\.[a-z0-9-]+)*$/.test(s)) return null;
+    if (s !== "localhost" && !s.includes(".")) return null;
+    if (BUILTIN_HOSTS.test(s)) return { builtin: true, host: s };
+    if (!explicitWildcard && s.startsWith("www.")) {
+      s = s.slice(4);
+    }
+    const hostPattern = s === "localhost" ? "localhost" : "*." + s;
+    return {
+      builtin: false,
+      host: s,
+      pattern: `${scheme}://${hostPattern}/*`
+    };
+  }
+
   const api = {
     DEFAULT_SHORTCUTS,
+    parseCustomSite,
     defaultShortcuts,
     isModifierOnlyCode,
     normalizeBinding,

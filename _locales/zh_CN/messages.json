@@ -66,5 +66,26 @@
   },
   "donateKofiTitle": {
     "message": "Ko-fi（受 PayPal 台湾境内转账规定限制，仅供非台湾地区用户赞助）"
+  },
+  "customSitesTitle": {
+    "message": "自定义网站（按需授权）"
+  },
+  "customSitePlaceholder": {
+    "message": "例如 youtube.com"
+  },
+  "addSiteButton": {
+    "message": "添加"
+  },
+  "removeSiteTitle": {
+    "message": "移除"
+  },
+  "invalidSiteError": {
+    "message": "请输入有效的域名（例如 youtube.com）。"
+  },
+  "builtinSiteNotice": {
+    "message": "Disney+ 与 Prime Video 已内置支持。"
+  },
+  "permissionDeniedError": {
+    "message": "未获得该网站的授权。"
   }
 }

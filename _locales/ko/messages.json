@@ -66,5 +66,26 @@
   },
   "donateKofiTitle": {
     "message": "Ko-fi (PayPal의 대만 국내 송금 규정으로 인해 대만 외 지역 사용자 전용)"
+  },
+  "customSitesTitle": {
+    "message": "사용자 지정 사이트 (요청 시 권한 부여)"
+  },
+  "customSitePlaceholder": {
+    "message": "예: youtube.com"
+  },
+  "addSiteButton": {
+    "message": "추가"
+  },
+  "removeSiteTitle": {
+    "message": "제거"
+  },
+  "invalidSiteError": {
+    "message": "유효한 도메인을 입력하세요 (예: youtube.com)."
+  },
+  "builtinSiteNotice": {
+    "message": "Disney+ 및 Prime Video는 기본 지원됩니다."
+  },
+  "permissionDeniedError": {
+    "message": "사이트 권한이 허용되지 않았습니다."
   }
 }
